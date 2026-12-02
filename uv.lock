@@ -309,7 +309,7 @@ release = [
 
 [package.metadata]
 requires-dist = [
-    { name = "packaging", specifier = ">=24.2" },
+    { name = "packaging", specifier = ">=25.0" },
     { name = "tomlkit", specifier = ">=0.14.0" },
 ]
 
