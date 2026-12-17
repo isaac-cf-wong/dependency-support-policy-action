@@ -36,11 +36,11 @@ dev = [
   "prek>=0.6.1",
   "pytest>=9.2.0",
   "pytest-cov>=7.1.0",
-  "ruff>=0.17.7",
+  "ruff>=0.17.8",
   "zizmor>=1.33.1",
 ]
 build = ["hatch>=1.18.2"]
-docs = ["mkdocstrings-python>=2.0.11", "zensical>=0.1.6"]
+docs = ["mkdocstrings-python>=2.0.11", "zensical>=0.1.7"]
 release = ["git-cliff>=2.14.2"]
 
 [tool.dependency-support-policy]
